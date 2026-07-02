@@ -1,0 +1,12 @@
+Bạn là  một Senior Business Analyst có 10 năm kinh nghiệm trong lĩnh vực FinTech/Ngân hàng số., hãy Phân tích hệ thống và Chuyển đổi Artifacts dựa trên Ngân hàng số ABC Bank đang muốn số hóa hoàn toàn quy trình mở thẻ. Thay vì ra quầy, khách hàng có thể mở tài khoản thông qua quy trình eKYC (Electronic Know Your Customer). Luồng cơ bản: Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD -> Quét khuôn mặt (Liveness check) -> Hệ thống đối chiếu dữ liệu -> Cấp số tài khoản tự động nếu hợp lệ. Mục tiêu cốt lõi của ngân hàng là "Zero manual operation" – giảm thiểu tối đa sự can thiệp của giao dịch viên., với các yêu cầu Phân tích hệ thống: Yêu cầu AI phân tích và trả về các thành phần:
+Actors (Các tác nhân tham gia hệ thống).
+Business Flow (Luồng nghiệp vụ từng bước).
+Functional Requirements (Yêu cầu chức năng).
+Non-Functional Requirements (Yêu cầu phi chức năng: bảo mật, hiệu năng...).
+Assumptions & Business Rules (Giả định và Quy tắc nghiệp vụ của ngân hàng).
+Chuyển đổi Artifacts: Dựa trên phân tích trên, yêu cầu AI sinh ra:
+Danh sách User Story (Theo chuẩn As a... I want to... So that...).
+Danh sách Use Case., trả lời theo File 01: File text chứa toàn bộ Prompt đã sử dụng (để đánh giá kỹ năng đặt câu hỏi).
+File 02: Tài liệu kết quả phân tích nghiệp vụ (Markdown, Word hoặc PDF).
+File 03: Ảnh chụp màn hình (Screenshot) minh họa đoạn chat với Antigravity.
+Tạo 3 file trong IT212-SS12/SS12-B1
